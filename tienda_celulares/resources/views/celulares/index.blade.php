@@ -16,7 +16,7 @@
       @if($cel->imagen)
         <img src="{{ asset('storage/'.$cel->imagen) }}" 
              class="card-img-top rounded-top-4"
-             style="height:220px;object-fit:cover;">
+             style="height:220px;object-fit:cover;" alt="IMAGEN">
       @endif
 
       <div class="card-body">
